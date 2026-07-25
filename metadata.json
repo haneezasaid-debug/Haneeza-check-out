@@ -1,0 +1,6 @@
+{
+  "name": "Haneeza CLOSERS Persuasive Cart",
+  "description": "An interactive e-commerce cart prototype for Haneeza modest activewear, demonstrating the CLOSERS persuasion framework and Affordance principles with a live Lecture Mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
