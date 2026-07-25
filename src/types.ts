@@ -10,16 +10,16 @@ export interface CartItem {
   sku: string;
 }
 
-export type ClosersCode = 'C' | 'L' | 'O' | 'S1' | 'S2' | 'E' | 'R' | 'A';
+export type ClosersCode = 'C' | 'L' | 'O' | 'S1' | 'S2' | 'E' | 'R' | 'A' | 'Ethics';
 
 export type ViewMode = 'presentation' | 'psd-audit' | 'after' | 'before' | 'split';
 
 export interface PersuasionAnnotation {
   id: number;
   code: string;
-  letter: 'C' | 'L' | 'O' | 'S' | 'E' | 'R' | 'A';
+  letter: string;
   title: string;
-  categoryName: 'Convenience' | 'Loss Avoidance' | 'Own Identity' | 'Status' | 'Emotion' | 'Recognition' | 'Stickiness' | 'Affordance';
+  categoryName: string;
   targetElement: string;
   beforeText: string;
   afterText: string;

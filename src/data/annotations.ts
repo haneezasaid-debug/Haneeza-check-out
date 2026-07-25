@@ -137,5 +137,22 @@ export const CLOSERS_ANNOTATIONS: PersuasionAnnotation[] = [
     whyItWorks: "Applies Gaver's 1991 2x2 Affordance Grid. Having the promo code visible and available directly on the cart surface converts a traditionally Hidden Affordance (buried coupon inputs) into a Perceptible Affordance (Available + Signified). Combined with the visually dominant Teal 'Continue to Checkout' CTA button, the user receives unambiguous perceptual guidance.",
     evidenceText: "Gaver's 1991 Grid (CHI '91, Figure 2) & Gray et al. (2018, CHI Paper 534): 'Interface interference is defined with an explicit c.f. false or hidden affordances, citing Gaver. Making promo codes visible and single-click transforms buried hidden affordances into citable perceptible affordances.'",
   },
+  {
+    id: 9,
+    code: 'Ethics',
+    letter: 'Ethics',
+    title: 'Ethics & Legal Audit (Persuasion vs. Manipulation / Dark Patterns)',
+    categoryName: 'Ethics',
+    targetElement: 'Transparent Choice Architecture & Legal Compliance (FTC & EU DSA)',
+    beforeText: 'Manipulative dark patterns: fabricated countdown timers ("Offer expires in 04:59!"), fake stock levels ("Only 1 left!"), phantom viewer counters, or hidden recurring subscription defaults.',
+    afterText: 'Ethical persuasion: verifiable $150 free shipping threshold math, authentic customer ratings, explicit 1-tap discount chips, and zero hidden fees or deceptive traps.',
+    psychologicalMechanism: 'Persuasion vs. Manipulation / Dark Patterns: Ethical persuasion enhances decision-making transparency and processing fluency without deception. Coercive manipulation triggers artificial loss aversion or trickery, violating FTC Act §5 (Deceptive Practices) and EU Digital Services Act (DSA Art. 25) prohibitions on dark patterns.',
+    colorClass: 'bg-amber-600 text-white border-amber-700 shadow-amber-200',
+    systemTag: 'Legal & Ethics Audit',
+    framingTag: 'ethical persuasion vs. dark patterns',
+    onScreenText: 'FTC & EU DSA Compliant: Honest $150 free shipping math, real customer ratings, zero fake timers or drip pricing',
+    whyItWorks: 'Establishes a firm legal and ethical baseline. Grounding urgency on real, transparent business parameters (verifiable $150 shipping threshold) avoids deceptive dark pattern liability while building long-term consumer trust.',
+    evidenceText: 'FTC Enforcement Policy Statement on Deceptive Dark Patterns (2022) & EU Digital Services Act (DSA Art. 25) / Unfair Commercial Practices Directive (UCPD Directive 2005/29/EC): Strictly bans deceptive choice architecture, fake scarcity, and hidden fees. Transparent, value-added framing remains legally sound persuasive UX.',
+  },
 ];
 

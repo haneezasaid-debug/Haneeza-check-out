@@ -107,7 +107,7 @@ export const LectureSidebar: React.FC<LectureSidebarProps> = ({
         {/* List of All 8 Principles */}
         <div className="space-y-2">
           <h4 className="text-xs font-extrabold uppercase text-slate-500 tracking-wider">
-            All 8 Persuasive Annotations
+            All 9 Persuasive & Ethics Annotations
           </h4>
 
           <div className="space-y-2">

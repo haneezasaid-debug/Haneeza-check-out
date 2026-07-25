@@ -160,6 +160,22 @@ export const PresentationView: React.FC<PresentationViewProps> = ({
               </div>
             )}
 
+            {activeAnnotation.id === 9 && (
+              <div className="bg-gradient-to-r from-amber-950 via-amber-900 to-slate-900 border border-amber-500/80 p-3.5 rounded-xl flex items-start gap-2.5 text-xs text-amber-200 font-medium shadow-md">
+                <span className="p-1 bg-amber-400 text-slate-950 rounded-lg font-black font-mono text-xs flex-shrink-0 mt-0.5">
+                  ETHICS
+                </span>
+                <div className="space-y-1">
+                  <p className="font-bold text-amber-100">
+                    Ethics & Legal Implications (Point 9): Transparent Persuasion vs. Manipulative Dark Patterns
+                  </p>
+                  <p className="text-[11px] text-amber-200/90 leading-normal">
+                    Evaluates the legal boundary between persuasive choice architecture and unlawful manipulation under FTC Dark Pattern Policy (2022) and EU Digital Services Act (DSA Art. 25).
+                  </p>
+                </div>
+              </div>
+            )}
+
             <div className="flex flex-wrap items-center gap-2">
               <span className={`w-10 h-10 rounded-xl flex items-center justify-center font-black text-lg font-mono shadow-md ${
                 activeAnnotation.letter === 'A'
