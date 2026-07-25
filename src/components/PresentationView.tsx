@@ -114,15 +114,15 @@ export const PresentationView: React.FC<PresentationViewProps> = ({
             <span>Persuasive Surface Canvas (Haneeza Cart)</span>
           </div>
 
-          {/* Device Mockup Shell */}
-          <div className="relative w-full max-w-sm bg-slate-900 rounded-[2.5rem] p-3 border-4 border-slate-800 shadow-2xl">
+          {/* Device Mockup Shell - Fixed Mobile Dimensions (360px x 680px) */}
+          <div className="relative w-[360px] max-w-full h-[680px] bg-slate-900 rounded-[2.5rem] p-3 border-4 border-slate-800 shadow-2xl flex flex-col">
             {/* Phone Notch / Speaker */}
-            <div className="w-24 h-4 bg-slate-800 rounded-full mx-auto mb-2 flex items-center justify-center">
+            <div className="w-24 h-3.5 bg-slate-800 rounded-full mx-auto mb-2 flex items-center justify-center flex-shrink-0">
               <div className="w-3 h-1 bg-slate-700 rounded-full" />
             </div>
 
             {/* Rendered Cart Surface */}
-            <div className="relative bg-slate-100 text-slate-800 rounded-[1.75rem] overflow-hidden border border-slate-200">
+            <div className="relative flex-1 bg-slate-100 text-slate-800 rounded-[1.75rem] overflow-y-auto border border-slate-200 custom-scrollbar">
               <CartAfter
                 item={item}
                 onQuantityChange={onQuantityChange}
@@ -135,7 +135,7 @@ export const PresentationView: React.FC<PresentationViewProps> = ({
             </div>
 
             {/* Bottom Home Indicator */}
-            <div className="w-28 h-1 bg-slate-700 rounded-full mx-auto mt-2" />
+            <div className="w-28 h-1 bg-slate-700 rounded-full mx-auto mt-2 flex-shrink-0" />
           </div>
         </div>
 

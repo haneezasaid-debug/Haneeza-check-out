@@ -160,12 +160,12 @@ export default function App() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
             
             {/* BEFORE CART COLUMN */}
-            <div className="space-y-3">
-              <div className="flex items-center justify-between px-1">
+            <div className="space-y-3 flex flex-col items-center">
+              <div className="w-full flex items-center justify-between px-1 max-w-[360px]">
                 <div className="flex items-center gap-2">
                   <span className="w-3 h-3 rounded-full bg-slate-400"></span>
                   <h3 className="font-extrabold text-slate-100 text-base">
-                    1. BEFORE State <span className="font-normal text-slate-400 text-xs">(Bare-Bones Default)</span>
+                    1. BEFORE State <span className="font-normal text-slate-400 text-xs">(Default)</span>
                   </h3>
                 </div>
                 <span className="text-xs text-slate-400 font-medium bg-slate-800 px-2 py-0.5 rounded-full border border-slate-700">
@@ -173,17 +173,26 @@ export default function App() {
                 </span>
               </div>
 
-              <CartBefore
-                item={cartItem}
-                onQuantityChange={handleQuantityChange}
-                onRemove={handleRemove}
-                onCheckout={() => handleCheckout('before')}
-              />
+              {/* Fixed Dimension Mobile View (360px x 680px) */}
+              <div className="relative w-[360px] max-w-full h-[680px] bg-slate-900 rounded-[2.5rem] p-3 border-4 border-slate-800 shadow-2xl flex flex-col">
+                <div className="w-24 h-3.5 bg-slate-800 rounded-full mx-auto mb-2 flex items-center justify-center flex-shrink-0">
+                  <div className="w-3 h-1 bg-slate-700 rounded-full" />
+                </div>
+                <div className="relative flex-1 bg-slate-100 text-slate-800 rounded-[1.75rem] overflow-y-auto border border-slate-200 custom-scrollbar">
+                  <CartBefore
+                    item={cartItem}
+                    onQuantityChange={handleQuantityChange}
+                    onRemove={handleRemove}
+                    onCheckout={() => handleCheckout('before')}
+                  />
+                </div>
+                <div className="w-28 h-1 bg-slate-700 rounded-full mx-auto mt-2 flex-shrink-0" />
+              </div>
             </div>
 
             {/* AFTER CART COLUMN */}
-            <div className="space-y-3">
-              <div className="flex items-center justify-between px-1">
+            <div className="space-y-3 flex flex-col items-center">
+              <div className="w-full flex items-center justify-between px-1 max-w-[360px]">
                 <div className="flex items-center gap-2">
                   <span className="w-3 h-3 rounded-full bg-[#21B8C9]"></span>
                   <h3 className="font-extrabold text-slate-100 text-base flex items-center gap-1.5">
@@ -192,19 +201,28 @@ export default function App() {
                   </h3>
                 </div>
                 <span className="text-xs text-teal-200 font-extrabold bg-teal-900/80 px-2.5 py-0.5 rounded-full border border-teal-700">
-                  CLOSERS & Affordance Applied
+                  CLOSERS & Affordance
                 </span>
               </div>
 
-              <CartAfter
-                item={cartItem}
-                onQuantityChange={handleQuantityChange}
-                onRemove={handleRemove}
-                onCheckout={() => handleCheckout('after')}
-                isLectureMode={isLectureMode}
-                activeAnnotationId={activeAnnotation?.id}
-                onSelectAnnotation={(ann) => setActiveAnnotation(ann)}
-              />
+              {/* Fixed Dimension Mobile View (360px x 680px) */}
+              <div className="relative w-[360px] max-w-full h-[680px] bg-slate-900 rounded-[2.5rem] p-3 border-4 border-slate-800 shadow-2xl flex flex-col">
+                <div className="w-24 h-3.5 bg-slate-800 rounded-full mx-auto mb-2 flex items-center justify-center flex-shrink-0">
+                  <div className="w-3 h-1 bg-slate-700 rounded-full" />
+                </div>
+                <div className="relative flex-1 bg-slate-100 text-slate-800 rounded-[1.75rem] overflow-y-auto border border-slate-200 custom-scrollbar">
+                  <CartAfter
+                    item={cartItem}
+                    onQuantityChange={handleQuantityChange}
+                    onRemove={handleRemove}
+                    onCheckout={() => handleCheckout('after')}
+                    isLectureMode={isLectureMode}
+                    activeAnnotationId={activeAnnotation?.id}
+                    onSelectAnnotation={(ann) => setActiveAnnotation(ann)}
+                  />
+                </div>
+                <div className="w-28 h-1 bg-slate-700 rounded-full mx-auto mt-2 flex-shrink-0" />
+              </div>
             </div>
 
           </div>
@@ -212,8 +230,8 @@ export default function App() {
 
         {/* View Mode 3: BEFORE State Only */}
         {viewMode === 'before' && (
-          <div className="max-w-md mx-auto space-y-4 py-4">
-            <div className="text-center space-y-1">
+          <div className="flex flex-col items-center space-y-4 py-4">
+            <div className="text-center space-y-1 max-w-md">
               <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
                 Bare-Bones Default Cart
               </span>
@@ -223,19 +241,28 @@ export default function App() {
               </p>
             </div>
 
-            <CartBefore
-              item={cartItem}
-              onQuantityChange={handleQuantityChange}
-              onRemove={handleRemove}
-              onCheckout={() => handleCheckout('before')}
-            />
+            {/* Fixed Dimension Mobile View (360px x 680px) */}
+            <div className="relative w-[360px] max-w-full h-[680px] bg-slate-900 rounded-[2.5rem] p-3 border-4 border-slate-800 shadow-2xl flex flex-col">
+              <div className="w-24 h-3.5 bg-slate-800 rounded-full mx-auto mb-2 flex items-center justify-center flex-shrink-0">
+                <div className="w-3 h-1 bg-slate-700 rounded-full" />
+              </div>
+              <div className="relative flex-1 bg-slate-100 text-slate-800 rounded-[1.75rem] overflow-y-auto border border-slate-200 custom-scrollbar">
+                <CartBefore
+                  item={cartItem}
+                  onQuantityChange={handleQuantityChange}
+                  onRemove={handleRemove}
+                  onCheckout={() => handleCheckout('before')}
+                />
+              </div>
+              <div className="w-28 h-1 bg-slate-700 rounded-full mx-auto mt-2 flex-shrink-0" />
+            </div>
           </div>
         )}
 
         {/* View Mode 4: AFTER State Only */}
         {viewMode === 'after' && (
-          <div className="max-w-md mx-auto space-y-4 py-4">
-            <div className="text-center space-y-1">
+          <div className="flex flex-col items-center space-y-4 py-4">
+            <div className="text-center space-y-1 max-w-md">
               <span className="text-xs font-bold uppercase tracking-wider text-teal-400">
                 Persuasive Technology Redesign
               </span>
@@ -248,15 +275,24 @@ export default function App() {
               </p>
             </div>
 
-            <CartAfter
-              item={cartItem}
-              onQuantityChange={handleQuantityChange}
-              onRemove={handleRemove}
-              onCheckout={() => handleCheckout('after')}
-              isLectureMode={isLectureMode}
-              activeAnnotationId={activeAnnotation?.id}
-              onSelectAnnotation={(ann) => setActiveAnnotation(ann)}
-            />
+            {/* Fixed Dimension Mobile View (360px x 680px) */}
+            <div className="relative w-[360px] max-w-full h-[680px] bg-slate-900 rounded-[2.5rem] p-3 border-4 border-slate-800 shadow-2xl flex flex-col">
+              <div className="w-24 h-3.5 bg-slate-800 rounded-full mx-auto mb-2 flex items-center justify-center flex-shrink-0">
+                <div className="w-3 h-1 bg-slate-700 rounded-full" />
+              </div>
+              <div className="relative flex-1 bg-slate-100 text-slate-800 rounded-[1.75rem] overflow-y-auto border border-slate-200 custom-scrollbar">
+                <CartAfter
+                  item={cartItem}
+                  onQuantityChange={handleQuantityChange}
+                  onRemove={handleRemove}
+                  onCheckout={() => handleCheckout('after')}
+                  isLectureMode={isLectureMode}
+                  activeAnnotationId={activeAnnotation?.id}
+                  onSelectAnnotation={(ann) => setActiveAnnotation(ann)}
+                />
+              </div>
+              <div className="w-28 h-1 bg-slate-700 rounded-full mx-auto mt-2 flex-shrink-0" />
+            </div>
           </div>
         )}
 
